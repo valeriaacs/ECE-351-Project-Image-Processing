@@ -1,0 +1,15 @@
+PASS: Added original_grayscale.png
+PASS: Added sobel_software.png
+PASS: Added sobel_rtl_nominal.png
+PASS: Added sobel_rtl_aligned.png
+PASS: Added sobel_difference_nominal.png
+PASS: Added sobel_difference_aligned.png
+==================================================
+SOBEL COMPARISON FIGURE SUMMARY
+==================================================
+Panels generated: 6
+Figure width: 2060
+Figure height: 1400
+Resolution: 300 DPI metadata
+Output file: /home/freem25/ECE-351/ECE-351-Project-Image-Processing/verification/results/images/sobel_comparison.png
+RESULT: PASS
