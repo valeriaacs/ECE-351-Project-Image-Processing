@@ -1,0 +1,27 @@
+Time resolution is 1 ps
+========================================
+ ECE 351 - Sobel Manhattan ALU Tests
+========================================
+PASS: Test 1 | Gx=0 Gy=0 G=0 | Edge=0
+PASS: Test 2 | Gx=1020 Gy=0 G=1020 | Edge=255
+PASS: Test 3 | Gx=-1020 Gy=0 G=1020 | Edge=255
+PASS: Test 4 | Gx=0 Gy=1020 G=1020 | Edge=255
+PASS: Test 5 | Gx=0 Gy=-1020 G=1020 | Edge=255
+PASS: Test 6 | Gx=80 Gy=240 G=320 | Edge=255
+PASS: Test 7 | Gx=765 Gy=765 G=1530 | Edge=255
+PASS: Test 8 | Gx=80 Gy=240 G=320 | Edge=0
+PASS: Test 9 | Gx=80 Gy=240 G=320 | Edge=255
+PASS: Test 10 | Gx=80 Gy=240 G=320 | Edge=0
+PASS: Test 11 | Gx=80 Gy=240 G=320 | Edge=0
+PASS: Test 12 | Gx=0 Gy=0 G=0 | Edge=255
+PASS: Test 13 | Gx=0 Gy=0 G=0 | Edge=0
+PASS: Test 14 | Gx=0 Gy=0 G=0 | Edge=0
+PASS: Test 15 | Gx=765 Gy=765 G=1530 | Edge=0
+PASS: Test 16 | Gx=1020 Gy=0 G=1020 | Edge=255
+========================================
+Tests run:      16
+Tests failed:   0
+Cycles checked: 41
+ALL SOBEL ALU TESTS PASSED
+========================================
+$finish called at time : 1640 ns : File "C:/Users/alexl/Vivado_Projects/ECE351_Sobel_Integration/ECE351_Sobel_Integration.srcs/sim_1/imports/ECE351_Sobel_Week8/tb_edge_alu.v" Line 636

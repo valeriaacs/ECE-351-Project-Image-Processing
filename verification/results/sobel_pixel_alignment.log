@@ -1,0 +1,36 @@
+=======================================================
+ECE 351 - Sobel Pixel Alignment Diagnostics
+=======================================================
+Software pixels: 76800
+RTL pixels: 76158
+Missing output positions: 642
+
+Software white pixels: 8453
+RTL white pixels: 8453
+
+ALIGNMENT COMPARISONS
+-------------------------------------------------------
+Offset: 318 | Shift: -3 | Errors: 11446 | Agreement: 84.9707%
+Offset: 319 | Shift: -2 | Errors: 10938 | Agreement: 85.6378%
+Offset: 320 | Shift: -1 | Errors:  9356 | Agreement: 87.7150%
+Offset: 321 | Shift: +0 | Errors:  5206 | Agreement: 93.1642%
+Offset: 322 | Shift: +1 | Errors:     0 | Agreement: 100.0000%
+Offset: 323 | Shift: +2 | Errors:  5206 | Agreement: 93.1642%
+Offset: 324 | Shift: +3 | Errors:  9356 | Agreement: 87.7150%
+
+=======================================================
+ALIGNMENT DIAGNOSTIC SUMMARY
+=======================================================
+Nominal starting index: 321
+Best starting index: 322
+Best relative shift: 1
+Minimum pixel mismatches: 0
+Best agreement: 100.0000%
+Omitted leading positions: 322
+Omitted trailing positions: 320
+Omitted reference edge pixels: 0
+Exact agreement at best tested offset.
+
+NOTE: Alignment diagnostics only.
+A matching offset does not certify RTL correctness.
+=======================================================

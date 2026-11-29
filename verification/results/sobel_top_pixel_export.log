@@ -1,0 +1,29 @@
+Time resolution is 1 ps
+BRAM simulation memory initialized.
+Memory file: image_data.mem
+Total image pixels: 76800
+======================================
+ECE 351 - Week 8 Task 2
+Top-Level Processed Pixel Export
+======================================
+Image dimensions: 320 x 240
+Threshold: 50
+
+======================================
+PIXEL EXPORT VERIFICATION SUMMARY
+======================================
+Image pixels:       76800
+Expected outputs:   76158
+Valid windows:      76158
+Exported pixels:    76158
+Black pixels:       67705
+White pixels:       8453
+Invalid pixels:     0
+Valid timing errors:0
+Missing positions:  642
+Output file: output_image.txt
+EXPORT RESULT: PASS
+NOTE: Export verification only.
+End-to-end image correctness not certified.
+======================================
+$finish called at time : 768280 ns : File "C:/Users/alexl/Vivado_Projects/ECE351_Sobel_Integration/ECE351_Sobel_Integration.srcs/sim_1/imports/ECE351_Sobel_Week8/tb_top_pixel_export.v" Line 204

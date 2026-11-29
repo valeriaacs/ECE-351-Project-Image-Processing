@@ -1,0 +1,26 @@
+=====================================
+ECE 351 - Sobel Reference Model
+=====================================
+PASS: Uniform magnitude
+PASS: Vertical edge magnitude
+PASS: Horizontal edge magnitude
+PASS: Reversed edge magnitude
+PASS: Maximum magnitude
+PASS: Uniform image, zero threshold
+PASS: Gradient above threshold
+PASS: Gradient equal to threshold
+PASS: Gradient below threshold
+PASS: Maximum gradient, threshold 191
+PASS: Maximum gradient, threshold 192
+PASS: Maximum threshold
+PASS: Invert black pixel
+PASS: Invert white pixel
+PASS: Suppress border edge
+PASS: Suppress inverted border
+
+=====================================
+SOBEL REFERENCE TEST SUMMARY
+=====================================
+Tests passed: 16
+Tests failed: 0
+RESULT: PASS

@@ -1,0 +1,20 @@
+Time resolution is 1 ps
+======================================
+ECE 351 - Independent Sobel RTL Test
+C Reference vs Four-Stage Sobel ALU
+======================================
+
+======================================
+INDEPENDENT SOBEL VERIFICATION SUMMARY
+======================================
+Inputs sent:          1024
+Magnitude checks:     1024
+Output pixel checks:  1024
+Magnitude errors:     0
+Pixel errors:         0
+Valid timing errors:  0
+Invalid pixel errors: 0
+Total errors:         0
+RESULT: PASS
+======================================
+$finish called at time : 11016 ns : File "C:/Users/alexl/Vivado_Projects/ECE351_Sobel_Integration/ECE351_Sobel_Integration.srcs/sim_1/imports/ECE351_Sobel_Week8/tb_sobel_reference.v" Line 350
