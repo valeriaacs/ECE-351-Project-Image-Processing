@@ -1,0 +1,18 @@
+======================================
+ECE 351 - BRAM Reader Regression
+======================================
+
+======================================
+BRAM READER VERIFICATION SUMMARY
+======================================
+Expected pixels: 76800
+Received pixels: 76800
+BRAM read requests: 76800
+Address errors: 0
+Pixel errors: 0
+X coordinate errors: 0
+Y coordinate errors: 0
+Border errors: 0
+RESULT: PASS
+======================================
+tb_bram_reader.v:208: $finish called at 768170000 (1ps)

@@ -1,0 +1,76 @@
+==========================================================
+ECE 351 - Pipeline Correction Verification
+==========================================================
+WEEK 8 BASELINE COMPARISON
+PASS: Original Week 8 pixel stream reproduced
+
+DIRECT RTL STREAM COMPARISON
+Compared pixels: 76158
+Different pixels: 5206
+
+==========================================================
+ORIGINAL SOBEL PIPELINE
+==========================================================
+Reference pixels: 76800
+Exported pixels:  76158
+Missing positions: 642
+
+ALIGNMENT COMPARISONS
+----------------------------------------------------------
+Offset: 318 | Shift: -3 | Errors: 11446 | Agreement: 84.9707%
+Offset: 319 | Shift: -2 | Errors: 10938 | Agreement: 85.6378%
+Offset: 320 | Shift: -1 | Errors:  9356 | Agreement: 87.7150%
+Offset: 321 | Shift: +0 | Errors:  5206 | Agreement: 93.1642%
+Offset: 322 | Shift: +1 | Errors:     0 | Agreement: 100.0000%
+Offset: 323 | Shift: +2 | Errors:  5206 | Agreement: 93.1642%
+Offset: 324 | Shift: +3 | Errors:  9356 | Agreement: 87.7150%
+
+Nominal offset:       321
+Nominal mismatches:   5206
+Best offset:          322
+Best relative shift:  1
+Minimum mismatches:   0
+Omitted edge pixels:  0
+
+==========================================================
+CORRECTED SOBEL PIPELINE
+==========================================================
+Reference pixels: 76800
+Exported pixels:  76158
+Missing positions: 642
+
+ALIGNMENT COMPARISONS
+----------------------------------------------------------
+Offset: 318 | Shift: -3 | Errors: 10938 | Agreement: 85.6378%
+Offset: 319 | Shift: -2 | Errors:  9356 | Agreement: 87.7150%
+Offset: 320 | Shift: -1 | Errors:  5206 | Agreement: 93.1642%
+Offset: 321 | Shift: +0 | Errors:     0 | Agreement: 100.0000%
+Offset: 322 | Shift: +1 | Errors:  5206 | Agreement: 93.1642%
+Offset: 323 | Shift: +2 | Errors:  9356 | Agreement: 87.7150%
+Offset: 324 | Shift: +3 | Errors: 10938 | Agreement: 85.6378%
+
+Nominal offset:       321
+Nominal mismatches:   0
+Best offset:          321
+Best relative shift:  0
+Minimum mismatches:   0
+Omitted edge pixels:  0
+
+==========================================================
+CORRECTION VERIFICATION SUMMARY
+==========================================================
+Original nominal errors:  5206
+Corrected nominal errors: 0
+Errors eliminated:        5206
+Original best offset:     322
+Corrected best offset:    321
+Original minimum errors:  0
+Corrected minimum errors: 0
+NOMINAL ALIGNMENT RESULT: PASS
+
+NOTE:
+This test evaluates exported pixel alignment.
+It does not certify full-frame output coverage.
+Actual hardware BRAM latency remains unverified.
+No original teammate RTL files were modified.
+==========================================================

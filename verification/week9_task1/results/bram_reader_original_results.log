@@ -1,0 +1,28 @@
+======================================
+ECE 351 - BRAM Reader Regression
+======================================
+PIXEL FAIL: index=0 actual=37 expected=0
+X FAIL: index=0 actual=1 expected=0
+PIXEL FAIL: index=1 actual=74 expected=37
+X FAIL: index=1 actual=2 expected=1
+PIXEL FAIL: index=2 actual=111 expected=74
+X FAIL: index=2 actual=3 expected=2
+PIXEL FAIL: index=3 actual=148 expected=111
+X FAIL: index=3 actual=4 expected=3
+PIXEL FAIL: index=4 actual=185 expected=148
+X FAIL: index=4 actual=5 expected=4
+
+======================================
+BRAM READER VERIFICATION SUMMARY
+======================================
+Expected pixels: 76800
+Received pixels: 76800
+BRAM read requests: 76800
+Address errors: 0
+Pixel errors: 76799
+X coordinate errors: 76800
+Y coordinate errors: 240
+Border errors: 476
+RESULT: FAIL
+======================================
+tb_bram_reader.v:208: $finish called at 768170000 (1ps)

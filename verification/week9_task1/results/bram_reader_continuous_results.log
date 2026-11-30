@@ -1,0 +1,25 @@
+======================================
+ECE 351 - Continuous BRAM Verification
+======================================
+Frame 1 completed | Total pixels: 76800
+Frame 2 completed | Total pixels: 153600
+Frame 3 completed | Total pixels: 230400
+
+======================================
+CONTINUOUS MODE VERIFICATION SUMMARY
+======================================
+Expected frames: 3
+Completed frames: 3
+Expected pixels: 230400
+Received pixels: 230400
+BRAM read requests: 230400
+Address errors: 0
+Pixel errors: 0
+X coordinate errors: 0
+Y coordinate errors: 0
+Border errors: 0
+Valid timing errors: 0
+Frame completion errors: 0
+RESULT: PASS
+======================================
+tb_bram_continuous.v:244: $finish called at 2304300000 (1ps)

@@ -1,0 +1,45 @@
+BRAM simulation memory initialized.
+Memory file: image_data.mem
+Total image pixels: 76800
+Threshold: 50
+Inversion: 0
+======================================
+
+======================================
+PIPELINE PERFORMANCE SUMMARY
+======================================
+Clock period: 10 ns
+First input cycle: 5
+Last input cycle: 76804
+First window cycle: 651
+Last window cycle: 76808
+First output cycle: 655
+Last output cycle: 76812
+Frame done cycle: 76805
+Startup latency cycles: 650
+Window-to-output cycles: 4
+Input-to-last-output cycles: 76808
+Output stream cycles: 76158
+Output gap cycles: 0
+======================================
+DOWNSTREAM VERIFICATION SUMMARY
+======================================
+Input pixels: 76800
+Valid windows: 76158
+Interior windows: 75684
+Border windows: 474
+Output pixels: 76158
+First center index: 321
+Last center index: 76478
+Reader errors: 0
+Window errors: 0
+Border flag errors: 0
+Border clamp errors: 0
+Output pixel errors: 0
+Timing errors: 0
+Position errors: 0
+Missing positions: 642
+DOWNSTREAM RESULT: PASS
+Full-frame coverage evaluated separately.
+======================================
+integration/testbench/tb_sobel_performance.v:440: $finish called at 768280000 (1ps)
