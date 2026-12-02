@@ -1,0 +1,15 @@
+=====================================
+FULL-FRAME SOBEL REFERENCE RESULTS
+=====================================
+Image width:       320
+Image height:      240
+Input pixels:      76800
+Output pixels:     76800
+Threshold:         100
+Scaled threshold:  800
+Inversion:         0
+Border pixels:     1116
+Black pixels:      76800
+White pixels:      0
+Output file:       sobel_expected.txt
+RESULT: PASS

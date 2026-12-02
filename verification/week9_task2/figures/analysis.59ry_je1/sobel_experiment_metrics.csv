@@ -1,0 +1,10 @@
+image,threshold,inversion,software_white_pixels,rtl_white_pixels,leading_padding,trailing_padding,missing_positions,omitted_reference_edges,rtl_coverage_percent,rtl_compared_pixels,rtl_matching_pixels,rtl_mismatched_pixels,rtl_agreement_percent,rtl_mse,rtl_rmse,rtl_psnr_db,full_compared_pixels,full_matching_pixels,full_mismatched_pixels,full_agreement_percent,full_mse,full_rmse,full_psnr_db
+psu_logo,25,0,10911,10911,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
+psu_logo,50,0,8453,8453,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
+psu_logo,100,0,4327,4327,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
+geometric_shapes,25,0,3547,3547,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
+geometric_shapes,50,0,2665,2665,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
+geometric_shapes,100,0,1576,1576,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
+grayscale_gradients,25,0,245,245,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
+grayscale_gradients,50,0,0,0,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
+grayscale_gradients,100,0,0,0,321,321,642,0,99.1640625,76158,76158,0,100.0,0.0,0.0,inf,76800,76800,0,100.0,0.0,0.0,inf
